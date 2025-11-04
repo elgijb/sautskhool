@@ -5,12 +5,13 @@
   <title>אתר טיולים בישראל – דף הבית</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="light-theme">
   <header>
     <div class="logo-area">
       <h1>אתר טיולים בישראל</h1>
     </div>
     <nav>
+      <button id="themeToggle" class="theme-toggle" title="החלפת ערכת צבעים">🌙</button>
       <ul>
         <li><a href="main.html" class="active">דף הבית</a></li>
         <li><a href="about.html">על הנושא</a></li>
@@ -21,23 +22,36 @@
       </ul>
     </nav>
   </header>
+
   <main class="content">
     <section class="hero">
-      <img src="images/hero.jpg" alt="נוף ישראלי">
+      <img src="images/hero_coast.jpg" alt="חוף הים התיכון">
       <div class="hero-text">
         <h2>ברוכים הבאים לאתר הטיולים</h2>
         <p>כאן תמצאו רעיונות למסלולים, מידע למטייל ומשאבים נוספים.</p>
       </div>
+      <iframe src="https://www.youtube.com/embed/TahwAR1ZQ1o" allowfullscreen></iframe>
     </section>
+
     <section>
       <h2>מה תוכלו למצוא באתר?</h2>
-      <p>האתר נועד לתת מבט קצר על אפשרויות טיול בישראל לפי אזורים. תוכלו לעבור בין הדפים, לקרוא על הסיבה לבחירת הנושא, לראות טבלה של אתרים, ולהירשם כדי לקבל עדכונים.</p>
-      <p>לקבלת מידע נוסף על תיירות בישראל ניתן לבקר גם באתרי תיירות רשמיים.</p>
+      <p>האתר מציג מסלולים מרהיבים בכל אזור בארץ, תמונות, מידע שימושי וטפסים.</p>
       <p><a href="https://israel.travel" target="_blank" rel="noopener noreferrer">קישור לאתר תיירות חיצוני</a></p>
     </section>
   </main>
+
   <footer>
     <p>© 2025 אתר טיולים בישראל</p>
   </footer>
+
+  <script>
+    const toggleBtn = document.getElementById("themeToggle");
+    const body = document.body;
+    toggleBtn.addEventListener("click", () => {
+      body.classList.toggle("dark-theme");
+      body.classList.toggle("light-theme");
+      toggleBtn.textContent = body.classList.contains("dark-theme") ? "☀️" : "🌙";
+    });
+  </script>
 </body>
 </html>
