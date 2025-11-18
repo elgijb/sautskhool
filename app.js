@@ -9,6 +9,7 @@ const translations = {
     "nav.south": "טיולים בדרום",
     "nav.register": "הרשמה",
     "nav.admin": "לוח אדמין",
+    "nav.menu": "תפריט",
     "landing.heading": "אתר טיולים בישראל",
     "landing.byline": "הוכן על ידי: אנדריי אלגין",
     "landing.enter": "כניסה לאתר",
@@ -28,6 +29,16 @@ const translations = {
     "home.regionCenter": "המרכז – פארקים עירוניים, טיילות לאורך החוף ואתרים היסטוריים בלב הערים.",
     "home.regionSouth": "הדרום – מדבר הנגב, מכתשים ואתרי מורשת שמאפשרים לראות שמיים מלאים בכוכבים.",
     "home.safetyNote": "לפני כל יציאה לטיול מומלץ לבדוק תחזית מזג אוויר, שעות פתיחה, דרגת קושי והתאמה לגיל המטיילים.",
+    "home.galleryTitle": "גלריית השראה מהשטח",
+    "home.galleryIntro": "כמה תמונות קצרות שמדגישות את הגיוון הישראלי – נחלים בצפון, טיילות במרכז ומרחבי המדבר בדרום.",
+    "home.galleryNorthTitle": "גליל עליון",
+    "home.galleryNorthText": "מסלולי מים מוצלים, תצפיות על הכנרת ושילוב של טבע עם כפרים ציוריים.",
+    "home.galleryCenterTitle": "טיילות החוף",
+    "home.galleryCenterText": "הליכה רגועה לאורך הים, מוזיאונים, שווקים ורוח עירונית שמחה.",
+    "home.gallerySouthTitle": "מרחבי המדבר",
+    "home.gallerySouthText": "מכתשים, קניונים צרים ולילות מלאי כוכבים שמרגישים כמו חלום.",
+    "home.mapTitle": "מפת נקודות עניין",
+    "home.mapText": "התקרבו והתרחקו במפה, מצאו אזורים שמעניינים אתכם ותכננו את הצעד הבא במסע.",
     "about.title": "למה בחרתי בנושא הזה?",
     "about.p1": "בחרתי בנושא טיולים בישראל כי זה נושא שמחבר בין טבע, היסטוריה ותרבות. הוא מציג את יופייה של הארץ שלנו.",
     "about.p2": "בכל טיול אפשר להכיר שכבות שונות של הארץ: שבילי הליכה בטבע, אתרים ארכיאולוגיים, ערים מודרניות וחיי יום־יום. האתר מדגיש את השילוב הזה דרך דוגמאות פשוטות ונגישות.",
@@ -91,6 +102,12 @@ const translations = {
     "register.regionNorth": "צפון",
     "register.regionCenter": "מרכז",
     "register.regionSouth": "דרום",
+    "register.interestsTitle": "תחומי עניין",
+    "register.interestNature": "זרימות טבע ומים",
+    "register.interestHistory": "היסטוריה ואתרי מורשת",
+    "register.interestCity": "טיולים עירוניים",
+    "register.interestAdventure": "אתגר והרפתקה",
+    "register.message": "מסר חופשי",
     "register.agree": "אני מאשר/ת קבלת עדכונים בדוא״ל",
     "register.submit": "שליחה",
     "register.success": "ההרשמה נשמרה! תודה.",
@@ -101,6 +118,7 @@ const translations = {
     "admin.subtitle": "צפייה בחשבונות שנרשמו וניהול גישה לאתר",
     "admin.unlocked": "הגישה פתוחה",
     "admin.locked": "הגישה חסומה",
+    "admin.toggleLock": "החלפת מצב",
     "admin.lockAction": "חסימת האתר",
     "admin.unlockAction": "פתיחת האתר",
     "admin.userTableTitle": "חשבונות רשומים",
@@ -109,8 +127,16 @@ const translations = {
     "admin.table.region": "אזור מועדף",
     "admin.table.interest": "רמת עניין",
     "admin.table.gender": "מין",
+    "admin.table.interests": "תחומי עניין",
+    "admin.table.notes": "הודעה",
     "admin.table.date": "תאריך הרשמה",
-    "admin.empty": "עדיין אין נרשמים להצגה."
+    "admin.empty": "עדיין אין נרשמים להצגה.",
+    "admin.loginTitle": "כניסת מנהל",
+    "admin.loginHint": "הקלידו את סיסמת הניהול כדי להציג את נתוני המשתמשים ולנהל את הגישה לאתר.",
+    "admin.loginPassword": "סיסמת אדמין",
+    "admin.loginSubmit": "כניסה",
+    "admin.loginError": "סיסמה שגויה. נסו שוב.",
+    "admin.logout": "התנתקות"
   },
   en: {
     "site.title": "Travel Israel Portal",
@@ -122,6 +148,7 @@ const translations = {
     "nav.south": "South Trips",
     "nav.register": "Register",
     "nav.admin": "Admin Panel",
+    "nav.menu": "Menu",
     "landing.heading": "Travel Israel Portal",
     "landing.byline": "Created by: Andrey Elgin",
     "landing.enter": "Enter the site",
@@ -141,6 +168,16 @@ const translations = {
     "home.regionCenter": "Center – city parks, seaside promenades and historic sites inside busy towns.",
     "home.regionSouth": "South – the Negev desert, natural craters and heritage sites with amazing starry skies.",
     "home.safetyNote": "Always check the forecast, opening hours, difficulty level and age suitability before any hike.",
+    "home.galleryTitle": "Field inspiration gallery",
+    "home.galleryIntro": "A few snapshots that highlight Israel’s variety – northern streams, central promenades and the vast desert.",
+    "home.galleryNorthTitle": "Upper Galilee",
+    "home.galleryNorthText": "Shaded water trails, Sea of Galilee viewpoints and charming rural stops.",
+    "home.galleryCenterTitle": "Coastal promenades",
+    "home.galleryCenterText": "Relaxed seaside walks, museums, markets and vibrant city vibes.",
+    "home.gallerySouthTitle": "Desert horizons",
+    "home.gallerySouthText": "Craters, narrow canyons and star-filled nights that feel otherworldly.",
+    "home.mapTitle": "Interactive map of highlights",
+    "home.mapText": "Use the map to zoom in on areas that interest you and sketch the next leg of your trip.",
     "about.title": "Why I chose this topic",
     "about.p1": "Israel’s nature, history, and culture meet in every journey. This site spotlights that beauty.",
     "about.p2": "On each trip you can touch different “layers” of the country: nature trails, archaeology, modern cities and everyday life. The site shows this mix with simple, accessible examples.",
@@ -204,6 +241,12 @@ const translations = {
     "register.regionNorth": "North",
     "register.regionCenter": "Center",
     "register.regionSouth": "South",
+    "register.interestsTitle": "Areas of interest",
+    "register.interestNature": "Nature & water",
+    "register.interestHistory": "History & heritage",
+    "register.interestCity": "City walks",
+    "register.interestAdventure": "Adventure",
+    "register.message": "Tell us more",
     "register.agree": "I agree to receive email updates",
     "register.submit": "Submit",
     "register.success": "Registration saved! Thank you.",
@@ -214,6 +257,7 @@ const translations = {
     "admin.subtitle": "Review sign-ups and control site access",
     "admin.unlocked": "Access is open",
     "admin.locked": "Access is locked",
+    "admin.toggleLock": "Toggle lock",
     "admin.lockAction": "Lock the site",
     "admin.unlockAction": "Unlock the site",
     "admin.userTableTitle": "Registered accounts",
@@ -222,8 +266,16 @@ const translations = {
     "admin.table.region": "Preferred region",
     "admin.table.interest": "Interest level",
     "admin.table.gender": "Gender",
+    "admin.table.interests": "Interests",
+    "admin.table.notes": "Notes",
     "admin.table.date": "Registration date",
-    "admin.empty": "No registrations yet."
+    "admin.empty": "No registrations yet.",
+    "admin.loginTitle": "Admin access",
+    "admin.loginHint": "Enter the admin password to view user data and manage locks.",
+    "admin.loginPassword": "Admin password",
+    "admin.loginSubmit": "Sign in",
+    "admin.loginError": "Wrong password. Try again.",
+    "admin.logout": "Log out"
   },
   ru: {
     "site.title": "Путешествия по Израилю",
@@ -235,6 +287,7 @@ const translations = {
     "nav.south": "Поездки на юге",
     "nav.register": "Регистрация",
     "nav.admin": "Админ-панель",
+    "nav.menu": "Меню",
     "landing.heading": "Путешествия по Израилю",
     "landing.byline": "Подготовил: Андрей Элгин",
     "landing.enter": "Войти на сайт",
@@ -254,6 +307,16 @@ const translations = {
     "home.regionCenter": "Центр — городские парки, набережные у моря и исторические места в центре мегаполисов.",
     "home.regionSouth": "Юг — пустыня Негев, природные кратеры и объекты наследия с невероятным звёздным небом.",
     "home.safetyNote": "Перед поездкой обязательно проверьте прогноз погоды, часы работы, сложность маршрута и его пригодность по возрасту.",
+    "home.galleryTitle": "Галерея вдохновения",
+    "home.galleryIntro": "Несколько снимков, подчёркивающих разнообразие: северные реки, центральные набережные и простор пустыни.",
+    "home.galleryNorthTitle": "Верхняя Галилея",
+    "home.galleryNorthText": "Тенистые тропы у воды, виды на Кинерет и уютные деревни.",
+    "home.galleryCenterTitle": "Приморские прогулки",
+    "home.galleryCenterText": "Спокойные набережные, музеи, рынки и энергичный городской ритм.",
+    "home.gallerySouthTitle": "Пустынные горизонты",
+    "home.gallerySouthText": "Кратеры, каньоны и звёздные ночи, будто из другой реальности.",
+    "home.mapTitle": "Карта интересных точек",
+    "home.mapText": "Увеличивайте карту, находите нужные регионы и планируйте следующий этап маршрута.",
     "about.title": "Почему я выбрал эту тему",
     "about.p1": "Путешествия по Израилю объединяют природу, историю и культуру, показывая красоту страны.",
     "about.p2": "Каждая поездка раскрывает разные «слои» страны: природные тропы, археологию, современные города и повседневную жизнь. Сайт подчёркивает это сочетание через простые и понятные примеры.",
@@ -317,6 +380,12 @@ const translations = {
     "register.regionNorth": "Север",
     "register.regionCenter": "Центр",
     "register.regionSouth": "Юг",
+    "register.interestsTitle": "Интересующие темы",
+    "register.interestNature": "Природа и вода",
+    "register.interestHistory": "История и наследие",
+    "register.interestCity": "Городские прогулки",
+    "register.interestAdventure": "Экстрим и приключения",
+    "register.message": "Свободное сообщение",
     "register.agree": "Согласен получать обновления по почте",
     "register.submit": "Отправить",
     "register.success": "Регистрация сохранена! Спасибо.",
@@ -327,6 +396,7 @@ const translations = {
     "admin.subtitle": "Просмотр регистраций и управление доступом",
     "admin.unlocked": "Доступ открыт",
     "admin.locked": "Доступ заблокирован",
+    "admin.toggleLock": "Переключить доступ",
     "admin.lockAction": "Заблокировать сайт",
     "admin.unlockAction": "Открыть сайт",
     "admin.userTableTitle": "Зарегистрированные аккаунты",
@@ -335,8 +405,16 @@ const translations = {
     "admin.table.region": "Регион",
     "admin.table.interest": "Интерес",
     "admin.table.gender": "Пол",
+    "admin.table.interests": "Темы интереса",
+    "admin.table.notes": "Сообщение",
     "admin.table.date": "Дата регистрации",
-    "admin.empty": "Пока нет зарегистрированных пользователей."
+    "admin.empty": "Пока нет зарегистрированных пользователей.",
+    "admin.loginTitle": "Вход администратора",
+    "admin.loginHint": "Введите пароль администратора, чтобы увидеть данные и управлять доступом.",
+    "admin.loginPassword": "Пароль админа",
+    "admin.loginSubmit": "Войти",
+    "admin.loginError": "Неверный пароль. Попробуйте снова.",
+    "admin.logout": "Выйти"
   }
 };
 
@@ -352,11 +430,20 @@ const regionLabels = {
   south: { he: "דרום", en: "South", ru: "Юг" }
 };
 
+const interestLabels = {
+  nature: { he: "טבע ומים", en: "Nature & water", ru: "Природа и вода" },
+  history: { he: "היסטוריה ומורשת", en: "History & heritage", ru: "История и наследие" },
+  city: { he: "טיולים עירוניים", en: "City walks", ru: "Городские прогулки" },
+  adventure: { he: "אתגר והרפתקה", en: "Adventure", ru: "Приключения" }
+};
+
 const localeMap = {
   he: "he-IL",
   en: "en-US",
   ru: "ru-RU"
 };
+
+const ADMIN_PASS = "admin123";
 
 document.addEventListener("DOMContentLoaded", () => {
   const body = document.body;
@@ -368,6 +455,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const emptyState = document.getElementById("emptyState");
   const lockToggle = document.getElementById("lockToggle");
   const lockStatus = document.getElementById("lockStatus");
+  const adminLoginOverlay = document.getElementById("adminLogin");
+  const adminLoginStatus = document.getElementById("adminLoginStatus");
+  const adminLogoutBtn = document.getElementById("adminLogout");
+  const adminPanel = document.querySelector(".admin-panel");
 
   let currentLanguage = localStorage.getItem("siteLanguage") || "he";
 
@@ -383,6 +474,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  initNavMenus();
   applyLanguage(currentLanguage);
 
   themeToggle?.addEventListener("click", () => {
@@ -402,12 +494,16 @@ document.addEventListener("DOMContentLoaded", () => {
       const formData = new FormData(registerForm);
       try {
         const users = getStoredUsers();
+        const interests = formData.getAll("interests").filter(Boolean);
+        const message = (formData.get("message") || "").toString().trim();
         users.push({
           name: formData.get("fullname") || "",
           email: formData.get("email") || "",
           region: formData.get("region") || "center",
           interest: formData.get("interest") || "",
           gender: formData.get("gender") || "other",
+           interests,
+           message,
           timestamp: new Date().toISOString()
         });
         localStorage.setItem("siteUsers", JSON.stringify(users));
@@ -450,6 +546,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const dict = translations[currentLanguage];
     document.documentElement.lang = localeMap[currentLanguage] || "he-IL";
     document.documentElement.dir = currentLanguage === "he" ? "rtl" : "ltr";
+    body.setAttribute("dir", currentLanguage === "he" ? "rtl" : "ltr");
+    if (languageSwitcher) {
+      languageSwitcher.value = currentLanguage;
+    }
     if (currentLanguage === "he") {
       body.classList.remove("ltr");
     } else {
@@ -494,6 +594,8 @@ document.addEventListener("DOMContentLoaded", () => {
           dateStyle: "short",
           timeStyle: "short"
         });
+        const interestList = formatInterests(user.interests);
+        const note = formatMessage(user.message);
         return `
           <tr>
             <td>${sanitize(user.name)}</td>
@@ -501,6 +603,8 @@ document.addEventListener("DOMContentLoaded", () => {
             <td>${regionLabels[user.region]?.[currentLanguage] || user.region}</td>
             <td>${sanitize(user.interest)}</td>
             <td>${genderLabels[user.gender]?.[currentLanguage] || genderLabels.other[currentLanguage]}</td>
+            <td>${interestList}</td>
+            <td>${note}</td>
             <td>${date}</td>
           </tr>
         `;
@@ -510,6 +614,18 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function sanitize(value) {
     return value ? value.toString().replace(/[<>]/g, "") : "";
+  }
+
+  function formatInterests(list) {
+    if (!Array.isArray(list) || !list.length) return "—";
+    return list
+      .map((key) => interestLabels[key]?.[currentLanguage] || key)
+      .join(", ");
+  }
+
+  function formatMessage(value) {
+    const content = (value || "").toString().trim();
+    return content ? sanitize(content) : "—";
   }
 
   function updateLockUI() {
@@ -547,6 +663,80 @@ document.addEventListener("DOMContentLoaded", () => {
       body.classList.remove("locked");
     } else {
       body.classList.remove("locked");
+    }
+  }
+
+  function initNavMenus() {
+    const navs = document.querySelectorAll("nav");
+    navs.forEach((navEl) => {
+      const toggle = navEl.querySelector(".menu-toggle");
+      const list = navEl.querySelector(".nav-list") || navEl.querySelector("ul");
+      if (!toggle || !list) return;
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.addEventListener("click", () => {
+        const opened = navEl.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", opened.toString());
+      });
+      list.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          if (window.innerWidth <= 900) {
+            navEl.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          }
+        });
+      });
+    });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 900) {
+        document.querySelectorAll("nav").forEach((navEl) => {
+          navEl.classList.remove("open");
+          navEl.querySelector(".menu-toggle")?.setAttribute("aria-expanded", "false");
+        });
+      }
+    });
+  }
+
+  function initAdminGate() {
+    if (body.dataset.page !== "admin") return;
+    toggleAdminAccess(localStorage.getItem("adminAuth") === "true");
+    const form = adminLoginOverlay?.querySelector("form");
+    form?.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const passwordInput = form.querySelector("input[type='password']");
+      const password = passwordInput?.value || "";
+      if (password === ADMIN_PASS) {
+        localStorage.setItem("adminAuth", "true");
+        form.reset();
+        toggleAdminAccess(true);
+      } else if (adminLoginStatus) {
+        adminLoginStatus.dataset.visible = "true";
+        adminLoginStatus.dataset.state = "error";
+        adminLoginStatus.textContent = translations[currentLanguage]["admin.loginError"];
+      }
+    });
+
+    adminLogoutBtn?.addEventListener("click", () => {
+      localStorage.removeItem("adminAuth");
+      toggleAdminAccess(false);
+    });
+  }
+
+  function toggleAdminAccess(isAuthed) {
+    if (isAuthed) {
+      body.classList.remove("admin-locked");
+      adminLoginOverlay?.classList.add("is-hidden");
+      adminPanel?.removeAttribute("aria-busy");
+      if (adminLoginStatus) {
+        adminLoginStatus.dataset.visible = "false";
+        adminLoginStatus.textContent = "";
+      }
+      renderUsersTable();
+      updateLockUI();
+    } else {
+      body.classList.add("admin-locked");
+      adminLoginOverlay?.classList.remove("is-hidden");
+      adminPanel?.setAttribute("aria-busy", "true");
     }
   }
 });
