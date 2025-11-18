@@ -5,35 +5,45 @@
   <title>טיולים בדרום – אתר טיולים בישראל</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="light-theme" data-page="south">
   <header>
     <div class="logo-area">
-      <h1>אתר טיולים בישראל</h1>
+      <h1 data-i18n="site.title">אתר טיולים בישראל</h1>
     </div>
     <nav>
+      <div class="nav-controls">
+        <button id="themeToggle" class="theme-toggle" type="button" title="החלפת ערכת צבעים">🌙</button>
+        <select id="languageSwitcher" class="language-switcher" aria-label="Language selector">
+          <option value="he">עב</option>
+          <option value="en">EN</option>
+          <option value="ru">RU</option>
+        </select>
+      </div>
       <ul>
-        <li><a href="main.html">דף הבית</a></li>
-        <li><a href="about.html">על הנושא</a></li>
-        <li><a href="places.html">אתרי טיול</a></li>
-        <li><a href="north.html">טיולים בצפון</a></li>
-        <li><a href="south.html" class="active">טיולים בדרום</a></li>
-        <li><a href="register.html">הרשמה</a></li>
+        <li><a data-i18n="nav.home" href="main.html">דף הבית</a></li>
+        <li><a data-i18n="nav.about" href="about.html">על הנושא</a></li>
+        <li><a data-i18n="nav.places" href="places.html">אתרי טיול</a></li>
+        <li><a data-i18n="nav.north" href="north.html">טיולים בצפון</a></li>
+        <li><a data-i18n="nav.south" href="south.html" class="active">טיולים בדרום</a></li>
+        <li><a data-i18n="nav.register" href="register.html">הרשמה</a></li>
+        <li><a data-i18n="nav.admin" href="admin.html">לוח אדמין</a></li>
       </ul>
     </nav>
   </header>
   <main class="content">
-    <h2>טיולים בדרום</h2>
-    <p>הדרום מציע חוויות מדבריות, אתרי נוף ומורשת.</p>
+    <h2 data-i18n="south.title">טיולים בדרום</h2>
+    <p data-i18n="south.intro">הדרום מציע חוויות מדבריות, אתרי נוף ומורשת.</p>
     <img src="images/south_desert.jpg" alt="מדבר הנגב" class="content-image">
     <ol>
-      <li>מצדה</li>
-      <li>עין עבדת</li>
-      <li>מכתש רמון</li>
+      <li data-i18n="south.item1">מצדה</li>
+      <li data-i18n="south.item2">עין עבדת</li>
+      <li data-i18n="south.item3">מכתש רמון</li>
     </ol>
-    <p><a href="places.html">חזרה לרשימת האתרים</a></p>
+    <p><a href="places.html" data-i18n="south.back">חזרה לרשימת האתרים</a></p>
   </main>
   <footer>
-    <p>© 2025 אתר טיולים בישראל</p>
+    <p data-i18n="footer.copy">© 2025 אתר טיולים בישראל</p>
   </footer>
+  <script src="app.js"></script>
 </body>
 </html>

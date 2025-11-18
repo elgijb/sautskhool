@@ -5,20 +5,28 @@
   <title>אתר טיולים בישראל – דף הבית</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="light-theme">
+<body class="light-theme" data-page="home">
   <header>
     <div class="logo-area">
-      <h1>אתר טיולים בישראל</h1>
+      <h1 data-i18n="site.title">אתר טיולים בישראל</h1>
     </div>
     <nav>
-      <button id="themeToggle" class="theme-toggle" title="החלפת ערכת צבעים">🌙</button>
+      <div class="nav-controls">
+        <button id="themeToggle" class="theme-toggle" type="button" title="החלפת ערכת צבעים">🌙</button>
+        <select id="languageSwitcher" class="language-switcher" aria-label="Language selector">
+          <option value="he">עב</option>
+          <option value="en">EN</option>
+          <option value="ru">RU</option>
+        </select>
+      </div>
       <ul>
-        <li><a href="main.html" class="active">דף הבית</a></li>
-        <li><a href="about.html">על הנושא</a></li>
-        <li><a href="places.html">אתרי טיול</a></li>
-        <li><a href="north.html">טיולים בצפון</a></li>
-        <li><a href="south.html">טיולים בדרום</a></li>
-        <li><a href="register.html">הרשמה</a></li>
+        <li><a data-i18n="nav.home" href="main.html" class="active">דף הבית</a></li>
+        <li><a data-i18n="nav.about" href="about.html">על הנושא</a></li>
+        <li><a data-i18n="nav.places" href="places.html">אתרי טיול</a></li>
+        <li><a data-i18n="nav.north" href="north.html">טיולים בצפון</a></li>
+        <li><a data-i18n="nav.south" href="south.html">טיולים בדרום</a></li>
+        <li><a data-i18n="nav.register" href="register.html">הרשמה</a></li>
+        <li><a data-i18n="nav.admin" href="admin.html">לוח אדמין</a></li>
       </ul>
     </nav>
   </header>
@@ -27,31 +35,22 @@
     <section class="hero">
       <img src="images/hero_coast.jpg" alt="חוף הים התיכון">
       <div class="hero-text">
-        <h2>ברוכים הבאים לאתר הטיולים</h2>
-        <p>כאן תמצאו רעיונות למסלולים, מידע למטייל ומשאבים נוספים.</p>
+        <h2 data-i18n="home.heroTitle">ברוכים הבאים לאתר הטיולים</h2>
+        <p data-i18n="home.heroText">כאן תמצאו רעיונות למסלולים, מידע למטייל ומשאבים נוספים.</p>
       </div>
-      <iframe src="https://www.youtube.com/embed/TahwAR1ZQ1o" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/f9eHpZN9_G8" title="Israel travel inspiration video" allowfullscreen></iframe>
     </section>
 
     <section>
-      <h2>מה תוכלו למצוא באתר?</h2>
-      <p>האתר מציג מסלולים מרהיבים בכל אזור בארץ, תמונות, מידע שימושי וטפסים.</p>
-      <p><a href="https://israel.travel" target="_blank" rel="noopener noreferrer">קישור לאתר תיירות חיצוני</a></p>
+      <h2 data-i18n="home.sectionTitle">מה תוכלו למצוא באתר?</h2>
+      <p data-i18n="home.sectionText">האתר מציג מסלולים מרהיבים בכל אזור בארץ, תמונות, מידע שימושי וטפסים.</p>
+      <p><a href="https://israel.travel" target="_blank" rel="noopener noreferrer" data-i18n="home.externalLink">קישור לאתר תיירות חיצוני</a></p>
     </section>
   </main>
 
   <footer>
-    <p>© 2025 אתר טיולים בישראל</p>
+    <p data-i18n="footer.copy">© 2025 אתר טיולים בישראל</p>
   </footer>
-
-  <script>
-    const toggleBtn = document.getElementById("themeToggle");
-    const body = document.body;
-    toggleBtn.addEventListener("click", () => {
-      body.classList.toggle("dark-theme");
-      body.classList.toggle("light-theme");
-      toggleBtn.textContent = body.classList.contains("dark-theme") ? "☀️" : "🌙";
-    });
-  </script>
+  <script src="app.js"></script>
 </body>
 </html>

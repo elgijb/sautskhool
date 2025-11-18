@@ -5,52 +5,63 @@
   <title>טופס הרשמה – אתר טיולים בישראל</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="light-theme" data-page="register">
   <header>
     <div class="logo-area">
-      <h1>אתר טיולים בישראל</h1>
+      <h1 data-i18n="site.title">אתר טיולים בישראל</h1>
     </div>
     <nav>
+      <div class="nav-controls">
+        <button id="themeToggle" class="theme-toggle" type="button" title="החלפת ערכת צבעים">🌙</button>
+        <select id="languageSwitcher" class="language-switcher" aria-label="Language selector">
+          <option value="he">עב</option>
+          <option value="en">EN</option>
+          <option value="ru">RU</option>
+        </select>
+      </div>
       <ul>
-        <li><a href="main.html">דף הבית</a></li>
-        <li><a href="about.html">על הנושא</a></li>
-        <li><a href="places.html">אתרי טיול</a></li>
-        <li><a href="north.html">טיולים בצפון</a></li>
-        <li><a href="south.html">טיולים בדרום</a></li>
-        <li><a href="register.html" class="active">הרשמה</a></li>
+        <li><a data-i18n="nav.home" href="main.html">דף הבית</a></li>
+        <li><a data-i18n="nav.about" href="about.html">על הנושא</a></li>
+        <li><a data-i18n="nav.places" href="places.html">אתרי טיול</a></li>
+        <li><a data-i18n="nav.north" href="north.html">טיולים בצפון</a></li>
+        <li><a data-i18n="nav.south" href="south.html">טיולים בדרום</a></li>
+        <li><a data-i18n="nav.register" href="register.html" class="active">הרשמה</a></li>
+        <li><a data-i18n="nav.admin" href="admin.html">לוח אדמין</a></li>
       </ul>
     </nav>
   </header>
   <main class="content">
-    <h2>טופס הרשמה למשתמש חדש</h2>
+    <h2 data-i18n="register.title">טופס הרשמה למשתמש חדש</h2>
     <form action="#" method="post" class="register-form">
-      <label for="fullname">שם מלא</label>
+      <label for="fullname" data-i18n="register.fullname">שם מלא</label>
       <input type="text" id="fullname" name="fullname" required>
-      <label for="email">דוא״ל</label>
+      <label for="email" data-i18n="register.email">דוא״ל</label>
       <input type="email" id="email" name="email" required>
-      <label for="password">סיסמה</label>
+      <label for="password" data-i18n="register.password">סיסמה</label>
       <input type="password" id="password" name="password" required>
-      <label for="age">גיל</label>
+      <label for="age" data-i18n="register.age">גיל</label>
       <input type="number" id="age" name="age" min="10" max="120">
-      <label for="interest">רמת עניין בנושא (1–10)</label>
+      <label for="interest" data-i18n="register.interest">רמת עניין בנושא (1–10)</label>
       <input type="number" id="interest" name="interest" min="1" max="10">
-      <p>מין:</p>
-      <label><input type="radio" name="gender" value="male"> זכר</label>
-      <label><input type="radio" name="gender" value="female"> נקבה</label>
-      <label for="region">אזור מועדף לטיולים</label>
+      <p data-i18n="register.gender">מין:</p>
+      <label><input type="radio" name="gender" value="male"> <span data-i18n="register.genderMale">זכר</span></label>
+      <label><input type="radio" name="gender" value="female"> <span data-i18n="register.genderFemale">נקבה</span></label>
+      <label for="region" data-i18n="register.region">אזור מועדף לטיולים</label>
       <select id="region" name="region">
-        <option value="north">צפון</option>
-        <option value="center">מרכז</option>
-        <option value="south">דרום</option>
+        <option value="north" data-i18n="register.regionNorth">צפון</option>
+        <option value="center" data-i18n="register.regionCenter">מרכז</option>
+        <option value="south" data-i18n="register.regionSouth">דרום</option>
       </select>
       <label class="checkbox-line">
-        <input type="checkbox" name="agree" required> אני מאשר/ת קבלת עדכונים בדוא״ל
+        <input type="checkbox" name="agree" required> <span data-i18n="register.agree">אני מאשר/ת קבלת עדכונים בדוא״ל</span>
       </label>
-      <button type="submit">שליחה</button>
+      <button type="submit" data-i18n="register.submit">שליחה</button>
+      <p class="form-status" id="registerStatus" data-i18n="register.success"></p>
     </form>
   </main>
   <footer>
-    <p>© 2025 אתר טיולים בישראל</p>
+    <p data-i18n="footer.copy">© 2025 אתר טיולים בישראל</p>
   </footer>
+  <script src="app.js"></script>
 </body>
 </html>
